@@ -437,3 +437,13 @@ https://img.shields.io/badge/ResearchGate-Publications-00CCBB
 "Power without wires, freedom without limits"
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `EXECUTIVE OVERVIEW`
+2. `WHITEPAPER`
+3. `TECHNICAL SPECIFICATION`
+4. `TECHNICAL IMPLEMENTATION`
+5. `COMPLETE PROJECT PACKAGE`
